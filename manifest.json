@@ -1,0 +1,1 @@
+{"name": "봉식이의 주식맛집", "short_name": "봉식이", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#fffaf0", "theme_color": "#7a1f2b", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
